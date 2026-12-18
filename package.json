@@ -1,0 +1,17 @@
+{
+  "name": "ara1853-truck-route-planner",
+  "version": "1.0.0",
+  "description": "ARA 1853 Truck Route Planner: truck cab dashboard. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
